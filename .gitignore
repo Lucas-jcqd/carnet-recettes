@@ -1,0 +1,6 @@
+# fichiers personnels
+notes-perso.txt
+brouilons/
+# fichiers système
+.DS_Store
+Thumbs.db
